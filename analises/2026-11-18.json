@@ -1,0 +1,120 @@
+{
+  "_sobre": "Análise revisada à mão em 18/11/2026. Cada chave presente aqui substitui o texto automático; apague uma chave para voltar ao automático. Comparação padrão com 16/10 (mesmo ponto do mês); o texto usa também 12/11 e 03/11.",
+  "achados": [
+    {
+      "classe": "crit",
+      "tag": "estoque",
+      "html": "<b>Cobertura de 72 dias e R$ 30,1 mi acima de 45 dias, os piores das 6 fotos.</b> Contra 16/10 (mesmo ponto do mês), o estoque foi de R$ 70,6 mi para R$ 78,3 mi com a venda praticamente igual (+0,9%). Desde 03/11 entraram R$ 7,7 mi em 15 dias; 43 fornecedores aumentaram (+R$ 11,1 mi). Nos últimos 6 dias o estoque subiu mais R$ 1,2 mi e a venda mensal caiu R$ 784 mil (L’Oréal −R$ 412 mil, Unilever −R$ 369 mil, Bombril −R$ 100 mil), o que empurra a cobertura para cima pelos dois lados."
+    },
+    {
+      "classe": "warn",
+      "tag": "margem",
+      "html": "<b>A margem voltou a 15,5% em 6 dias, e isso muda a leitura de 12/11.</b> A margem em reais subiu R$ 361 mil com a venda menor. A volta está nos mesmos três da queda: Unilever (11,7% → 14,2%), Colgate (14,8% → 17,7%) e L’Oréal (17,4% → 18,8%). Nas 6 fotos, Unilever variou entre 11,7% e 15,0% e Colgate entre 14,8% e 20,3%, subindo e descendo sem relação com o estoque. O mais provável é entrada de verba, bonificação ou ajuste de custo em datas diferentes. A conclusão de 12/11 de que a Colgate reduziu estoque à custa de margem foi precipitada. Fora dos três, a margem subiu foto a foto: 14,3% em 03/11, 14,6% em 12/11 e 14,8% agora."
+    },
+    {
+      "classe": "warn",
+      "tag": "Unilever e L’Oréal",
+      "html": "<b>Os dois somam R$ 9,9 mi acima de 45 dias, um terço do excesso da base.</b> Unilever segue em 59 dias (R$ 20,5 mi) e não voltou para perto de 50, como em 03/11; o critério combinado vale para a foto do início de dezembro. L’Oréal subiu R$ 662 mil em 6 dias, de 70 para 81 dias, enquanto a venda caiu de R$ 4,7 mi para R$ 4,3 mi."
+    },
+    {
+      "classe": "warn",
+      "tag": "Flora",
+      "html": "<b>Primeira melhora em 6 fotos, mas ainda o 3º maior excesso.</b> Os 4 cadastros foram de 151 para 132 dias: o principal caiu R$ 430 mil e a venda subiu de R$ 1,04 mi para R$ 1,12 mi. Ainda são R$ 5,9 mi de estoque e R$ 3,9 mi acima de 45 dias, mais do que em 03/11 (R$ 3,3 mi). A trava continua necessária até a cobertura ficar abaixo de 90 dias."
+    },
+    {
+      "classe": "crit",
+      "tag": "Bombril",
+      "html": "<b>Sexta foto sem melhora (69 → 75 → 81 → 96 → 109 → 118 dias).</b> A venda caiu de R$ 980 mil para R$ 669 mil por mês desde 01/10 (−32%) e o estoque está em R$ 2,6 mi, R$ 1,6 mi acima de 45 dias. É o fornecedor em que a falta de trava aparece mais claramente."
+    },
+    {
+      "classe": "warn",
+      "tag": "compras",
+      "html": "<b>Novas compras sem giro em 6 dias.</b> Santher +R$ 760 mil (57 → 74 dias), Raymundo da Fonte +R$ 475 mil (63 → 74), Neugebauer +R$ 357 mil (44 → 127, com venda de R$ 130 mil), J Macedo +R$ 268 mil (44 → 71), Bebidas Grassi +R$ 185 mil (129 → 152) e Marilan +R$ 141 mil (74 → 91). Arrozeira Pelotas foi de R$ 47 mil para R$ 160 mil com margem zero. B S Dist. Higiene recuou um pouco (172 → 146 dias), mas tem o dobro do estoque de 01/10."
+    },
+    {
+      "classe": "good",
+      "tag": "avanços",
+      "html": "Petrópolis chegou a 32 dias (R$ 345 mil, eram R$ 1,0 mi em 01/10), ainda com margem de −1,0%. Vinícola Campestre foi de 85 para 77 dias, Salon Line de 78 para 73 e Embelleze de 78 para 72. Siena saiu de 567 dias em 16/10 para 175."
+    },
+    {
+      "classe": "info",
+      "tag": "ruptura e cauda",
+      "html": "Ibituruna (8 dias, margem 14,2%) e Divina (6 dias, 24,8%) merecem reposição, com teto de cobertura; Coop Central Gaúcha e Olim estão quase zeradas, com margem abaixo de 10%. Sem venda restam 47 fornecedores, com 144 SKUs e R$ 80 mil. Acima de 180 dias: 15 fornecedores com R$ 1,1 mi (Grendene, Arrozeira Pelotas, Goiasminas, Los Valles, Casa Pontinha e outros)."
+    }
+  ],
+  "destaque": {
+    "titulo": "Margem por foto não serve para julgar fornecedor grande",
+    "paragrafos": [
+      "Unilever, Colgate e L’Oréal mudam 2 a 3 pontos de margem de uma foto para outra, em qualquer direção. Em 6 dias a margem total subiu 1,4 ponto, cerca de R$ 470 mil por mês na venda atual, sem nenhuma mudança de preço conhecida. Com essa oscilação, a foto não separa desconto de escoamento, verba atrasada e ajuste de custo. Até saber quando e como as verbas entram, a margem desses três deve ser lida por mês fechado.",
+      "O estoque não tem essa desculpa. Os R$ 7,7 mi a mais desde 03/11 custam cerca de R$ 92 mil por mês para carregar (a 1,2% a.m.), e a cobertura está em 72 dias, a pior da série, com a venda caindo."
+    ]
+  },
+  "plano": [
+    {
+      "prazo": "Até a próxima foto",
+      "titulo": "Travar, explicar e medir certo",
+      "itens": [
+        {
+          "titulo": "Travar Bombril e manter a trava da Flora.",
+          "texto": "Bombril: 6 fotos sem melhora e venda −32%. Flora: manter bloqueada a sugestão de compra até a cobertura ficar abaixo de 90 dias."
+        },
+        {
+          "titulo": "Saber como entram as verbas de Unilever, Colgate e L’Oréal.",
+          "texto": "Com o comercial e o financeiro: em que data e em qual conta entram verba, bonificação e ajuste de custo. Sem isso, não decidir nada sobre desconto desses três com base na margem da foto."
+        },
+        {
+          "titulo": "Explicar as compras sem giro dos últimos 6 dias.",
+          "texto": "Santher, Raymundo da Fonte, Neugebauer, J Macedo, Bebidas Grassi, Marilan e Arrozeira Pelotas: quem aprovou, com qual previsão de venda e se há direito de troca."
+        },
+        {
+          "titulo": "Fechar a liquidação da Petrópolis.",
+          "texto": "Restam R$ 345 mil vendidos abaixo do custo (−1,0%). Terminar com verba ou acordo da indústria."
+        },
+        {
+          "titulo": "Tirar a foto entre 1º e 3 de dezembro.",
+          "texto": "É a comparação limpa com 03/11. Critérios: Unilever perto de 50 dias, L’Oréal abaixo de 70, Flora abaixo de 130 e Bombril sem nova alta."
+        }
+      ]
+    },
+    {
+      "prazo": "30–60 dias",
+      "titulo": "Regra de compra",
+      "itens": [
+        {
+          "titulo": "Aprovação obrigatória acima da cobertura-alvo.",
+          "texto": "Pedido que deixe o fornecedor acima do alvo, inclusive de campanha, só com aprovação de quem responde pelo estoque. Ponto de partida: curva A 35–45 dias, B 45–60, C sob demanda."
+        },
+        {
+          "titulo": "Teto de cobertura para reposição.",
+          "texto": "A sugestão de compra mira a cobertura-alvo, não um lote. Neugebauer foi de 44 para 127 dias numa só entrada."
+        },
+        {
+          "titulo": "Margem por mês fechado com verbas.",
+          "texto": "Incluir verbas e bonificações na margem dos fornecedores da curva A, para comparar meses sem o ruído da data de lançamento."
+        },
+        {
+          "titulo": "Revisar margem dos fornecedores abaixo de 10%.",
+          "texto": "R$ 3,4 mi em estoque. Começar por Petrópolis, J.G.S.M e Arrozeira Pelotas (zero ou negativa)."
+        }
+      ]
+    },
+    {
+      "prazo": "60–90 dias",
+      "titulo": "Limpar e medir",
+      "itens": [
+        {
+          "titulo": "Liquidar a cauda parada.",
+          "texto": "15 fornecedores acima de 180 dias somam R$ 1,1 mi."
+        },
+        {
+          "titulo": "Terminar a inativação.",
+          "texto": "47 fornecedores sem venda, com 144 SKUs e R$ 80 mil: inativar cadastro e liberar endereços de picking."
+        },
+        {
+          "titulo": "Medir o custo por m² do CD.",
+          "texto": "Com o custo da operação e a ocupação por fornecedor, calcular quanto da margem o CD consome."
+        }
+      ]
+    }
+  ]
+}
